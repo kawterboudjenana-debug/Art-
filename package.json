@@ -1,0 +1,14 @@
+{
+  "name": "kawthar-anfal-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio site and admin for muralist Kawthar Anfal",
+  "scripts": {
+    "dev": "npx --yes serve -l 5173 .",
+    "build:vendor": "esbuild scripts/supabase-entry.js --bundle --format=esm --minify --outfile=js/vendor/supabase.js"
+  },
+  "devDependencies": {
+    "@supabase/supabase-js": "^2.119.0",
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}
